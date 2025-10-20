@@ -1,0 +1,164 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Nunito", sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  background-color: whitesmoke;
+  padding: 10px;
+  color: #1a3d7c;
+}
+.main-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.disruption-trip {
+  color: dodgerblue;
+}
+.info-text {
+  font-size: 0.8em;
+  font-weight: bold;
+}
+.titles-form {
+  font-size: 1.1em;
+  font-weight: bold;
+}
+.prefix {
+  color: gray;
+  font-weight: bold;
+  font-size: 0.8em;
+}
+.select-prefix {
+  width: 100%;
+  max-width: 1200px;
+  border: none;
+  background-color: white;
+  padding: 15px;
+  border-bottom: 1px solid;
+  margin: 10px 0 10px 0;
+  box-sizing: border-box;
+}
+.select-prefix:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px gray;
+  border-radius: 5px;
+}
+.select-reason,
+.select-state,
+.select-phone,
+.select-country,
+.select-region-code {
+  width: 100%;
+  max-width: 1200px;
+  border: none;
+  background-color: white;
+  padding: 15px;
+  border-bottom: 1px solid;
+  margin: 10px 0 10px 0;
+  box-sizing: border-box;
+}
+.form-flex-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.form-background {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 2px;
+}
+.input-form {
+  width: 100%;
+  max-width: 1200px;
+  border: none;
+  background-color: white;
+  padding: 15px;
+  margin: 10px 0 10px 0;
+  border-bottom: 1px solid;
+}
+.name-group {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 20px;
+}
+.billing-address-group,
+.billing-address-location,
+.billing-address-phone {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 20px;
+}
+.ticket-information-group {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 20px;
+}
+.ticket-information-trip-type {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.trip-type-buttons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.label-trip-type {
+  margin: 15px;
+  font-weight: bold;
+  color: black;
+}
+.radio-button {
+  margin: 25px;
+}
+.flight-information-group {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 20px;
+}
+.reason-request-group {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 20px;
+}
+.agree-conditions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  margin: 10px;
+}
+.terms-conditions {
+  font-size: 0.8em;
+  font-weight: bold;
+}
+button {
+  border: none;
+  width: 100%;
+  padding: 25px;
+  background-color: #e3132c;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 20px;
+}

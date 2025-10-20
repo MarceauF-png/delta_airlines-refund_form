@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!--https://www.delta.com/refund-form/-->
+<!doctype html>
+<html lang="en">
+
+<head>
+  <title>delta-travel-resolution-form</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+  <main>
+    <div class="main-wrapper">
+      <div class="main-container">
+        <h1>Travel Resolution Form</h1>
+        <p>At times, you may need to reach out to us to request a refund or eCredit for reasons other than a significant trip disruption. Use this form to request a refund or eCredit for:</p>
+        <ul>
+          <li>eCredit appeals</li>
+          <li>Fare difference for a seat downgrade</li>
+          <li>Fare difference for alternative flight to accommodate wheelchair or scooter</li>
+          <li>Cancellation due to a Serious Communicable Disease</li>
+        </ul>
+        <p>If your flight was <a href="https://www.delta.com/us/en/change-cancel/delayed-or-canceled-flight" class="disruption-trip" target="_blank"> canceled</a>, <a href="https://www.delta.com/us/en/change-cancel/schedule-changes" class="disruption-trip" target="_blank"> significantly changed</a> or <a href="https://www.delta.com/us/en/change-cancel/delayed-or-canceled-flight" class="disruption-trip" target="_blank"> delayed</a>, and you didn't take an alternative Delta flight, you can request a refund in the <a href="https://www.delta.com/us/en/delta-digital/mobile" class="disruption-trip" target="_blank"> Fly Delta app</a> or in <a href="https://www.delta.com/my-trips/search" class="disruption-trip" target="_blank">My Trips</a><br>Eligible <a href="https://www.delta.com/us/en/change-cancel/cancel-flight#refundtiming" class="disruption-trip" target="_blank">refund processing times</a> vary depending on your ticket payment method and refund eligibility.</p>
+        <form method="POST" action="/submit-form">
+          <div class="form-background">
+            <p class="info-text">All fields required unless noted</p>
+            <p class="titles-form">Contact Information</p>
+            <p class="prefix">Prefix (optional)</p>
+            <select class="select-prefix" name="prefix" id="prefix">
+              <option value="">Select Prefix</option>
+              <option value="mr">Mr</option>
+              <option value="mrs">Mrs</option>
+              <option value="ms">Ms</option>
+              <option value="mstr">Mstr</option>
+              <option value="miss">Miss</option>
+              <option value="dr">Dr</option>
+              <option value="rev">Rev</option>
+            </select>
+            <div class="form-flex-row">
+              <div class="name-group">
+                <label for="fname" hidden>First Name</label>
+                <input type="text" id="fname" name="fname" placeholder="First Name" class="input-form" required>
+                <label for="mname" hidden>Middle Name</label>
+                <input type="text" id="mname" name="mname" placeholder="Middle Name (optional)" class="input-form">
+                <label for="lname" hidden>Last Name</label>
+                <input type="text" id="lname" name="lname" placeholder="Last Name" class="input-form" required>
+              </div>
+              <label for="email" hidden>Email Address</label>
+              <input type="email" id="email" name="email" placeholder="Email Address" class="input-form" required>
+              <label for="conf-email" hidden>Confirm Email Address</label>
+              <input type="email" id="conf-email" name="conf-email" placeholder="Confirm Email Address" class="input-form" required>
+            </div>
+          </div>
+          <div class="form-background">
+            <div class="form-flex-row">
+              <p class="titles-form">Billing Address</p>
+              <div class="billing-address-group">
+                <select class="select-country" name="country-origin" id="country-origin">
+                  <option value="united-states">United States</option>
+                </select>
+                <label for="billing-address1" hidden>Billing Address 1</label>
+                <input type="text" id="billing-address1" name="billing-address1" placeholder="Billing Address 1" class="input-form" required>
+                <label for="billing-address2" hidden>Billing Address 2</label>
+                <input type="text" id="billing-address2" name="billing-address2" placeholder="Billing Address 2 (optional)" class="input-form">
+              </div>
+              <div class="billing-address-location">
+                <label for="city" hidden>City</label>
+                <input type="text" id="city" name="city" placeholder="City" class="input-form" required>
+                <select class="select-state" name="state-origin" id="state-origin">
+                  <option value="select-state">Select State</option>
+                </select>
+                <label for="zip-code" hidden>Zip Code</label>
+                <input type="text" id="zip-code" name="zip-code" placeholder="Zip Code" class="input-form" required>
+              </div>
+              <div class="billing-address-phone">
+                <select class="select-phone" name="phone-type" id="phone-type">
+                  <option value="cell">Cell</option>
+                  <option value="home">Home</option>
+                  <option value="business">Business</option>
+                  <option value="destination">Destination</option>
+                  <option value="other">Other</option>
+                </select>
+                <select class="select-region-code" name="region-code" id="region-code">
+                  <option value="united-states">United States</option>
+                </select>
+                <label for="phone" hidden>Phone Number</label>
+                <input type="text" id="phone" name="phone" placeholder="Phone Number" class="input-form" required>
+              </div>
+            </div>
+          </div>
+          <div class="form-background">
+            <div class="form-flex-row">
+              <p class="titles-form">Ticket information</p>
+              <div class="ticket-information-group">
+                <label for="ticket-document" hidden>Ticket or Document Number</label>
+                <input type="text" id="ticket-document" name="ticket-document" placeholder="Ticket or Document Number" class="input-form" required>
+                <label for="ticket-document-second" hidden>Second Ticket or Document Number (optional)</label>
+                <input type="text" id="ticket-document-second" name="ticket-document-second" placeholder="Second Ticket or Document Number (optional)" class="input-form">
+              </div>
+              <div class="ticket-information-trip-type">
+                <p class="titles-form">Trip type :</p>
+                <div class="trip-type-buttons">
+                  <input type="radio" id="domestic" name="trip-type" value="1" class="radio-button">
+                  <label for="domestic" class="label-trip-type">Domestic</label>
+                  <input type="radio" id="international" name="trip-type" value="2" class="radio-button">
+                  <label for="international" class="label-trip-type">International</label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="form-background">
+            <div class="form-flex-row">
+              <p class="titles-form">Flight Information</p>
+              <div class="flight-information-group">
+                <label for="flight-number" hidden>Flight Number</label>
+                <input type="text" id="flight-number" name="flight-number" placeholder="Flight Number" class="input-form" required>
+                <label for="flight-date" hidden>Flight Date</label>
+                <input type="date" id="flight-date" name="flight-date" class="input-form" required>
+                <label for="origin" hidden>Origin</label>
+                <input type="text" id="origin" name="origin" placeholder="Origin" class="input-form" required>
+              </div>
+            </div>
+          </div>
+          <div class="form-background">
+            <div class="form-flex-row">
+              <p class="titles-form">Reason for request</p>
+              <div class="reason-request-group">
+                <select class="select-reason" required>
+                  <option value="">Select a Reason for Request Form</option>
+                  <option value="flight-cancellation">Flight cancellation</option>
+                  <option value="flight-delay">Flight delay</option>
+                  <option value="seat-downgrade">Seat downgrade</option>
+                  <option value="serious-disease">Serious communicable disease</option>
+                  <option value="fare-difference">Fare difference to accommodate wheelchair/ scooter</option>
+                </select>
+                <label for="request-description" hidden>Origin</label>
+                <input type="text" id="request-description" name="request-description" placeholder="Request Descrption" class="input-form" required>
+              </div>
+            </div>
+          </div>
+          <div class="agree-conditions">
+            <input type="checkbox" id="terms-conditions" name="terms-conditions" value="terms-conditions" required>
+            <label for="terms-conditions" class="terms-conditions">I have read and agree to the <a href="https://www.delta.com/us/en/legal/terms-of-use" target="_blank" class="disruption-trip"> Terms and Conditions.</label>
+          </div>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </div>
+  </main>
+</body>
+
+</html>
+    
+  </body>
+  
+</html>
